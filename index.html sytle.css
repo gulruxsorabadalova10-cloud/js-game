@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js game</title>
+</head>
+<body>
+    <script src=".//app.js"></script>
+    <script src="./style.css"></script>
+
+<div class="content">
+    <h2 class="content_title">Rock Paper Scissors</h2>
+    <div class="wrapper">
+        <div class="wrapper_content">
+            <img src="" alt="">
+            <span>1-player</span>
+
+        </div>
+        <div class="wrapper_content">
+            <img src="" alt="">
+            <span>2-player</span>
+        </div>
+    </div>
+    <button class="btn">start</button>
+    <p class="result">you won </p>
+</div>
+
+</body>
+</html>
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui,  sans-serif;
+}
+
+.content{
+    max-width: 750px;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 50px 30px;
+}
+
+.content_title{
+    font-size: 46px;
+    line-height: 120%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+
+.wrapper_content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.wrapper_content > img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+
+.btn{
+    width: 50%;
+    padding: 7px 60px;
+    background-color: blueviolet;
+    color: #fff;
+    font-size: 25px;
+    text-transform: uppercase;
+    display: block;
+    margin: 30px auto 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+.result{
+    font-size: 25px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
